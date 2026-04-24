@@ -1,0 +1,19 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Data files (too large for GitHub)
+data/btcusd_1-min_data.csv
+data/archive.zip
+
+# Tuning outputs
+tuning_results.csv
+tuning_changepoint.png
+
+# Test files
+test_tuner.py
+
+# Streamlit secrets
+.streamlit/secrets.toml
