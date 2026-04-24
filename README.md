@@ -53,7 +53,7 @@ This project uses the **Bitcoin Historical Data** dataset from Kaggle:
 
 ---
 
-### 3. Download the dataset
+### Download the dataset
 
 The data folder already exists in the repo but is empty.
 You need to download the BTC dataset manually from Kaggle:
@@ -67,10 +67,6 @@ data/
 
 The app accepts both minute-level and daily CSV files.
 It resamples automatically on upload — no extra steps needed.
-
-### 4. Run the application
-
-streamlit run app.py
 
 ---
 
