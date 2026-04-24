@@ -16,6 +16,7 @@ This project was built as part of a practical AI Engineering curriculum. It allo
 
 ---
 
+
 ## Project Structure
 
 ```
@@ -51,6 +52,28 @@ This project uses the **Bitcoin Historical Data** dataset from Kaggle:
 - The app automatically resamples minute-level data to daily frequency on upload
 
 ---
+
+### 3. Download the dataset
+
+The data folder already exists in the repo but is empty.
+You need to download the BTC dataset manually from Kaggle:
+
+Link: https://www.kaggle.com/datasets/mczielinski/bitcoin-historical-data
+
+After download, place the CSV file inside the data/ folder like this:
+
+data/
+└── btcusd_1-min_data.csv
+
+The app accepts both minute-level and daily CSV files.
+It resamples automatically on upload — no extra steps needed.
+
+### 4. Run the application
+
+streamlit run app.py
+
+---
+
 
 ## Setup Instructions
 
