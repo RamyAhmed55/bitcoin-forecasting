@@ -7,6 +7,10 @@ __pycache__/
 # Data files (too large for GitHub)
 data/btcusd_1-min_data.csv
 data/archive.zip
+data/btc_daily.csv
+
+# Keep the folder itself
+!data/.gitkeep
 
 # Tuning outputs
 tuning_results.csv
